@@ -187,19 +187,16 @@ nav_order: 2
         biotransformation of PFAS precursors in AFFF-impacted solids
       </h3>
       <p class="paper-venue">
-        <em>In preparation</em>
+        <em>bioRxiv · 2026</em>
         <a
           class="paper-link"
-          href="{{ '/assets/pdf/poster_bioavailability.pdf' | relative_url }}"
+          href="https://doi.org/10.64898/2026.12.07.770974"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Open PFAS bioavailability poster in a new tab"
-          title="Research poster"
-        >[Poster Link]</a>
+          aria-label="Open PFAS biotransformation preprint in a new tab"
+        >[Link]</a>
       </p>
-      <p class="paper-role">
-        Co-first author with Anna-Ricarda Schittich
-      </p>
+      <p class="paper-role">Co-first author with Anna-Schittich</p>
 
       {% assign highlight_image = site.static_files | where: "path", "/assets/img/pfas_bioavailability_inprep.png" | first %}
       {% if highlight_image %}
