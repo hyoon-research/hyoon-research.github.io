@@ -131,7 +131,7 @@ nav_order: 2
       <em>bioRxiv · 2026</em>
       <a
         class="paper-link"
-        href="https://doi.org/10.64898/2026.12.23.776286"
+        href="https://www.biorxiv.org/content/10.64898/2026.12.23.776286v1"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Open PFAS machine learning preprint in a new tab"
