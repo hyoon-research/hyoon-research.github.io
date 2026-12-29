@@ -137,7 +137,7 @@ nav_order: 2
         aria-label="Open PFAS machine learning preprint in a new tab"
       >[Link]</a>
     </p>
-    <p class="paper-role">First author</p>
+    <p class="paper-role">Corresponding author</p>
 
 
       {% assign highlight_image = site.static_files | where: "path", "/assets/img/pfas_ml_inprep.png" | first %}
