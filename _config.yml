@@ -225,8 +225,11 @@ display_categories:
 scholar:
   last_name:
   - Yoon
+  - "Yoon*"
+  - "Yoon#"
   first_name:
   - Hyun
+  - "H."
   style: apa
   locale: en
   source: "/_bibliography/"
