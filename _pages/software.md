@@ -26,7 +26,7 @@ nav_order: 4
        class="btn btn-outline-primary btn-sm"
        target="_blank"
        rel="noopener noreferrer">GitHub Repository</a>
-    <a href="https://doi.org/10.64898/2026.12.23.776286"
+    <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776286v1"
        class="btn btn-outline-secondary btn-sm"
        target="_blank"
        rel="noopener noreferrer">Read Preprint</a>
