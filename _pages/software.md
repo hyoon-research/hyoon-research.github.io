@@ -37,6 +37,7 @@ nav_order: 4
 <br>
 
 
+
 ### Graph-Based Deep Learning for Chemical Property Prediction
 
 <div class="card mt-3">
@@ -49,11 +50,12 @@ nav_order: 4
     </h6>
     <p class="card-text">
       An ongoing deep learning project that leverages molecular graph
-      encoders and knowledge transfer to predict pKa and pH under
-      relevant chemical and environmental conditions. The framework aims
-      to transfer learned molecular representations across related
+      encoders and knowledge transfer to predict acid dissociation
+      constants (p<i>K</i><sub>a</sub>) and solid–water distribution
+      coefficients (<i>K</i><sub>d</sub>). The framework aims to
+      transfer learned molecular representations across related
       prediction tasks, improving predictive capabilities for environmental
-      chemicals with limited experimental data.
+      contaminants with limited experimental data.
     </p>
     <a href="#"
        class="btn btn-outline-secondary btn-sm disabled"
@@ -62,6 +64,7 @@ nav_order: 4
 </div>
 
 <br>
+
 
 
 ### Open Science Commitment
