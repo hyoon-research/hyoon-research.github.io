@@ -122,22 +122,23 @@ nav_order: 2
     </h2>
 
     <article class="paper">
-      <h3 class="paper-title">
-        Molecular structure and environmental context jointly predict PFAS
-        biotransformation outcomes: a literature-derived machine learning analysis
-      </h3>
-      <p class="paper-venue">
-        <em>In preparation</em>
-        <a
-          class="paper-link"
-          href="{{ '/assets/pdf/poster_ml.pdf' | relative_url }}"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Open PFAS machine learning poster in a new tab"
-          title="Research poster"
-        >[Poster Link]</a>
-      </p>
-      <p class="paper-role">First author</p>
+    
+    <h3 class="paper-title">
+      The Effect of Molecular Structure and Environmental Conditions on PFAS
+      Biotransformation: A Literature-Derived Machine Learning Analysis
+    </h3>
+    <p class="paper-venue">
+      <em>bioRxiv · 2026</em>
+      <a
+        class="paper-link"
+        href="https://doi.org/10.64898/2026.12.23.776286"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Open PFAS machine learning preprint in a new tab"
+      >[Link]</a>
+    </p>
+    <p class="paper-role">First author</p>
+
 
       {% assign highlight_image = site.static_files | where: "path", "/assets/img/pfas_ml_inprep.png" | first %}
       {% if highlight_image %}
